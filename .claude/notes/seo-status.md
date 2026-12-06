@@ -1,4 +1,4 @@
-# SEO status (as of 2026-11-16)
+# SEO status (as of 2026-12-06)
 
 Production site: https://mehmoodulhaq570.netlify.app (Netlify, repo mehmoodulhaq570/Protfolio-reactjs, branch `main`).
 Confirmed by the owner: this domain is canonical, the LinkedIn handle `mehmodulhaq570` is correct, and there is no ORCID.
@@ -29,6 +29,12 @@ Confirmed by the owner: this domain is canonical, the LinkedIn handle `mehmodulh
   - Added a full-bleed `apple-touch-icon.png` (180×180), because iOS rounds corners itself and fills transparency with black. `index.html` uses it, with `favicon.ico` as a `sizes="any"` fallback ahead of the SVG.
   - The manifest `theme_color` is now `#2563eb`. The `<meta name="theme-color">` in `index.html` is still `#000000`.
   - Google caches favicons, so its results may show the old icon for days or weeks.
+- **PR #11, notes-update** (merged 2026-11-16): logged PRs #9 and #10 in these notes.
+- **PR #12, experience-14labs** (merged 2026-11-26): added the 14Labs Research and Technology role (AI Research Engineer).
+  - NESPAK became a past role, dated Jan 2026 – Oct 2026.
+  - Updated the homepage and /experience titles and descriptions in `src/data/seo.js`, the About text and `public/llms.txt`.
+  - Person JSON-LD: `jobTitle` is now "AI Research Engineer", `worksFor` is 14Labs (https://14labs.co), and "Crop-yield forecasting" was added to `knowsAbout`.
+- **PR #13, experience-14labs-date** (merged 2026-12-06): the 14Labs start date is Oct 2026, not Jun 2026, as confirmed by the owner. It now follows straight on from NESPAK.
 
 ## Scores
 - SEO audit: 46/100 at baseline (local), 81/100 live.
